@@ -21,13 +21,24 @@ I’m Mo. I studied mathematics and computer science at FSSM in Marrakech and no
 | [CustomerSupport AI](https://github.com/Oumohgh/CustomerSupport-AI) | Fine-tuned Llama 3.2 3B Instruct with QLoRA for customer questions about orders, deliveries and refunds. |
 | [Smart Delivery](https://github.com/Oumohgh/smart-delivery) | Built a FastAPI backend for parcel tracking, courier assignment by zone and delivery status history. |
 
-## Tools I use
+## Technology stack
 
-![Python, PyTorch, TensorFlow, scikit-learn, FastAPI, PostgreSQL, Docker, Git, JavaScript and Symfony](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,postgres,docker,git,js,symfony&perline=5)
+![Selected tools](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,azure,fastapi,php,symfony,js,html,css,c,latex,postgres,mysql,sqlite,mongodb,docker,git,github,githubactions,figma&perline=8)
 
-- **NLP and language models** — Hugging Face Transformers, PEFT, QLoRA, Keras
-- **Data and experiments** — pandas, NumPy, MLflow, Airflow
-- **APIs and databases** — FastAPI, Pydantic, SQLAlchemy, PostgreSQL
+| Area | Technologies and methods |
+| --- | --- |
+| **Generative AI & agents** | LangChain, LangGraph, LlamaIndex, Hugging Face Transformers, Sentence Transformers, MCP, RAG, prompt engineering, guardrails |
+| **LLMs & inference** | Llama 3.2 3B Instruct, fine-tuning, PEFT, 4-bit QLoRA, Ollama, vLLM, Gradio, OpenAI API, Azure OpenAI, Azure AI Foundry |
+| **Machine learning & vision** | scikit-learn, PyTorch, Torchvision, TensorFlow, Keras, OpenCV, CNNs, linear regression, logistic regression, Random Forest |
+| **NLP & evaluation** | TF-IDF, SimpleRNN, LSTM, macro F1, confusion matrices |
+| **Data science** | pandas, NumPy, Matplotlib, Seaborn, feature engineering, time series forecasting |
+| **Cloud & pipelines** | Microsoft Azure Cloud, Azure Data Factory, Azure Data Lake Storage Gen2, Azure Machine Learning Designer, Apache Airflow, ETL |
+| **ML operations** | MLflow, DVC, MLOps, DataOps, LLMOps, AgentOps |
+| **Languages & markup** | Python, PHP (OOP), JavaScript, HTML5, CSS3, C, SQL, LaTeX |
+| **Backend & platforms** | FastAPI, Pydantic, SQLAlchemy, Symfony, REST APIs, Postman, multi-tenant SaaS, ServiceNow administration and development |
+| **Databases** | PostgreSQL, MySQL, SQLite, MongoDB |
+| **Development & delivery** | Git, GitHub, GitHub Actions, CI/CD, Docker, Docker Compose, Claude Code |
+| **Design & teamwork** | Figma, Canva, wireframing, design systems, Jira, Trello, Agile, Scrum, Kanban |
 
 ## GitHub activity
 
