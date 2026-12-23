@@ -32,3 +32,8 @@ I’m Mo. I studied mathematics and computer science at FSSM in Marrakech and no
 ## GitHub activity
 
 [![Mohammed’s GitHub stats](https://github-readme-stats.vercel.app/api?username=Oumohgh&show_icons=true&hide_rank=true&hide_border=true&theme=transparent)](https://github.com/Oumohgh?tab=repositories)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+  <img alt="Snake tracing my GitHub contributions" src="./assets/snake.svg">
+</picture>
