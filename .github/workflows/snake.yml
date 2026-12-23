@@ -41,6 +41,16 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/snake.svg assets/snake-dark.svg
+          if ! grep -q 'assets/snake.svg' README.md; then
+            cat >> README.md <<'MARKDOWN'
+
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+            <img alt="Snake tracing my GitHub contributions" src="./assets/snake.svg">
+          </picture>
+          MARKDOWN
+            git add README.md
+          fi
           git diff --cached --quiet && exit 0
           git commit -m 'Refresh contribution snake graphics'
           git push origin HEAD:main
